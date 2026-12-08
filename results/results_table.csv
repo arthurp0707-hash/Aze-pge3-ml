@@ -1,0 +1,2 @@
+model,protocol,auc_mean,auc_std,ap_mean,ap_std,notes,date
+logreg_baseline,"5-fold stratified CV, seed 2026, train split only",0.7024,0.014,0.5501,0.0148,"4 leakage columns dropped (risk_score, customer_segment, repayment_delay_days, missed_payments)",2026-12-08
