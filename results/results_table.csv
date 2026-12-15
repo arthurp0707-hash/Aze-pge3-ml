@@ -1,3 +1,4 @@
 model,protocol,auc_mean,auc_std,ap_mean,ap_std,notes,date
 logreg_baseline,"5-fold stratified CV, seed 2026, train split only",0.7024,0.014,0.5501,0.0148,"4 leakage columns dropped (risk_score, customer_segment, repayment_delay_days, missed_payments)",2026-12-08
 tree_depth5,"5-fold stratified CV, seed 2026, train split only",0.7008,0.0192,,,DecisionTreeClassifier max_depth=5,2026-12-08
+forest_200,"5-fold stratified CV, seed 2026, train split only",0.6937,0.0155,0.5335,0.0162,max_features=sqrt; OOB AUC 0.6984,2026-12-15
