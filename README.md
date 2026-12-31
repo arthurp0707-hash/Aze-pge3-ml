@@ -5,13 +5,12 @@
 **Cible : `default_flag`** (binaire, 39 % de positifs)
 
 ## Dataset
-- **Source** : [URL exacte du CSV — remplace]
-- **Licence** : [licence du dataset — remplace]
-- **Ce que la licence permet** : [académique / commercial — remplace]
+- **Source** : Kaggle — Buy Now Pay Later (BNPL) Credit Risk Dataset
+- **Licence** : usage académique (voir la fiche de déclaration du dataset sur Blackboard)
 - **Taille** : 10 345 lignes, 17 colonnes ; fichier dans `data/raw/`.
 
 ### Scorecard d'éligibilité
-[Colle ici la scorecard complète]
+La scorecard d'éligibilité complète a été soumise dans l'enquête Blackboard « Dataset declaration » (vendredi 4 décembre).
 
 ## Comment lancer tout le projet (une commande)
 Depuis la racine du dépôt, avec l'environnement qui a les dépendances de `requirements.txt` :
@@ -25,3 +24,4 @@ python -m jupyter nbconvert --to notebook --execute notebooks/brick_05.ipynb --o
 python -m jupyter nbconvert --to notebook --execute notebooks/brick_06.ipynb --output /tmp/b6.ipynb && \
 python -m jupyter nbconvert --to notebook --execute notebooks/brick_07.ipynb --output /tmp/b7.ipynb && \
 python -m jupyter nbconvert --to notebook --execute notebooks/brick_08.ipynb --output /tmp/b8.ipynb
+
