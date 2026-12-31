@@ -3,3 +3,5 @@ logreg_baseline,"5-fold stratified CV, seed 2026, train split only",0.7024,0.014
 tree_depth5,"5-fold stratified CV, seed 2026, train split only",0.7008,0.0192,,,DecisionTreeClassifier max_depth=5,2026-12-08
 forest_200,"5-fold stratified CV, seed 2026, train split only",0.6937,0.0155,0.5335,0.0162,max_features=sqrt; OOB AUC 0.6984,2026-12-15
 hgb_native_cat,"5-fold stratified CV, seed 2026, train split only",0.7038,0.0153,0.5508,0.0174,"lr 0.1, early stopping; trees per fold [56, 59, 51, 60, 60]",2026-12-15
+forest_tuned,"5-fold stratified CV, seed 2026, train split only",0.707,0.0168,0.5545,0.0173,"tuned, 20 trials, best {'model__n_estimators': 300, 'model__min_samples_leaf': 10, 'model__max_features': 0.5, 'model__max_depth': None}; nested 0.7044",2026-12-31
+hgb_tuned,"5-fold stratified CV, seed 2026, train split only",0.7098,0.0199,0.5581,0.0215,"tuned, 20 trials, best {'model__l2_regularization': 0.0, 'model__learning_rate': 0.02510607517240366, 'model__max_leaf_nodes': 15, 'model__min_samples_leaf': 10}; nested 0.7071",2026-12-31
