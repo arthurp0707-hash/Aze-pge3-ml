@@ -6,3 +6,4 @@ hgb_native_cat,"5-fold stratified CV, seed 2026, train split only",0.7038,0.0153
 forest_tuned,"5-fold stratified CV, seed 2026, train split only",0.707,0.0168,0.5545,0.0173,"tuned, 20 trials, best {'model__n_estimators': 300, 'model__min_samples_leaf': 10, 'model__max_features': 0.5, 'model__max_depth': None}; nested 0.7044",2026-12-31
 hgb_tuned,"5-fold stratified CV, seed 2026, train split only",0.7098,0.0199,0.5581,0.0215,"tuned, 20 trials, best {'model__l2_regularization': 0.0, 'model__learning_rate': 0.02510607517240366, 'model__max_leaf_nodes': 15, 'model__min_samples_leaf': 10}; nested 0.7071",2026-12-31
 hgb_tuned_cost,"5-fold stratified CV, seed 2026, train split only",0.7088,,0.554,,"threshold 0.14, expected cost 159€ vs 718€ at 0.5, Brier 0.2018",2026-12-31
+hgb_tuned_test,"FIT ON FULL TRAIN, TEST SPLIT READ ONCE (brick 8)",0.6935,,0.5495,,"TEST — seuil 0.14, coût 167 EUR vs 699 EUR à 0.5, Brier 0.2063, IC AUC [0.671,0.716]",2026-12-31
